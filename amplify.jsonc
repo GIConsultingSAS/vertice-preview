@@ -1,0 +1,15 @@
+{
+  "name": "nlc-vertice-preview-pilot",
+  "deploy": {
+    "install": "true",
+    "build": "mkdir -p dist/vertice-preview && cp -R -- assets demo *.html *.ico *.jpg *.png *.svg robots.txt dist/vertice-preview/ && cp -- index.html dist/index.html",
+    "output_directory": "dist"
+  },
+  "spa_fallback": "/index.html",
+  "routes": {
+    "/": {
+      "status": 302,
+      "to": "/vertice-preview/"
+    }
+  }
+}
